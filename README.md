@@ -1,5 +1,6 @@
 # Optical and Atmospheric Mechanisms Underlying the Super Blue Blood Moon
 
+Preprint: https://doi.org/10.5281/zenodo.24581980
 A literature-based review exploring the science behind the **Super Blue Blood Moon (SBBM)**, with a focus on the optical and atmospheric mechanisms responsible for its characteristic reddish appearance and changes in sky polarization.
 
 ## 📄 About the Paper
